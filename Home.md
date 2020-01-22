@@ -12,7 +12,7 @@
 |How much machine can cost?|Try to make it within Rs 5000|Constraint|
 |Should the machine be user friendly?|Yes|Objective|
 |How the machine should be controlled|By smartphones|Objective|
-|For how much time should it work minimum|For 3 hrs|Constraint|
+|How long should it work?|For 3 hrs|Constraint|
 |How many types of seeds must be sown?|More than 10 types|Function|
 |Where do you want the seeds to be sown?|In farm (ground)|Function|
 |What should be the pattern of sowing?|In straight line|Function|
