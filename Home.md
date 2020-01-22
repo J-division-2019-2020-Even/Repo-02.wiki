@@ -5,4 +5,4 @@
 
 |Question|Answer|Objective/Function/Constraint|
 |----|----|----|
-
+|Should the machine be automatic or manual?|Machine should be automatic|Objective|
