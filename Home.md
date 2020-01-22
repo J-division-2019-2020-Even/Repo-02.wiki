@@ -2,6 +2,6 @@
 **Need Statement**:
 
 **1.1  Question and answer**
-|Question|Answer|Objective/Function/Constraint|
-|--------|------|-----------------------------|
+Question|Answer|Objective/Function/Constraint
+--------|------|-----------------------------
 
