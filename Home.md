@@ -5,22 +5,22 @@
 
 |Question|Answer|Objective/Function/Constraint|
 |----|----|----|
-|Should the machine be automatic or manual?|Machine should be automatic|Objective|
-|Machine should be fixed or portable?|Machine should be portable|Objective|
-|What should be the maximum weight of the machine?|Less than 3 kg|Constraint|
-|What should be the size of machine|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
-|How much machine can cost?|Try to make it within Rs 5000|Constraint|
-|Should the machine be user friendly?|Yes|Objective|
-|How the machine should be controlled|By smartphones|Objective|
-|How long should it work?|For 3 hrs|Constraint|
-|How many types of seeds must be sown?|More than 10 types|Function|
-|Where do you want the seeds to be sown?|In farm (ground)|Function|
-|What should be the pattern of sowing?|In straight line|Function|
-|What should be the speed of sowing?|Around 10 seeds per minute|Function|
-|In what environmental conditions should is function?|In all environmental conditions|Objective|
-|What should be the depth of sowing the seeds?| 4 cm |Constraint|
-|What is time given for construction of the device?| 3 months |Constraint|
-|How much seeds can it hold?|Around 500 grams in weight|Objective|
+|1. Should the machine be automatic or manual?|Machine should be automatic|Objective|
+|2. Machine should be fixed or portable?|Machine should be portable|Objective|
+|3. What should be the maximum weight of the machine?|Less than 3 kg|Constraint|
+|4. What should be the size of machine|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
+|5. How much machine can cost?|Try to make it within Rs 5000|Constraint|
+|6. Should the machine be user friendly?|Yes|Objective|
+|7. How the machine should be controlled|By smartphones|Objective|
+|8. How long should it work?|For 3 hrs|Constraint|
+|9. How many types of seeds must be sown?|More than 10 types|Function|
+|10.Where do you want the seeds to be sown?|In farm (ground)|Function|
+|11.What should be the pattern of sowing?|In straight line|Function|
+|12.What should be the speed of sowing?|Around 10 seeds per minute|Function|
+|13.In what environmental conditions should is function?|In all environmental conditions|Objective|
+|14.What should be the depth of sowing the seeds?| 4 cm |Constraint|
+|15.What is time given for construction of the device?| 3 months |Constraint|
+|16.How much seeds can it hold?|Around 500 grams in weight|Objective|
 
 **Problem deinition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
 3 months.
