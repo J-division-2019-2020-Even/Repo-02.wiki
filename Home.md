@@ -20,3 +20,4 @@
 |In what environmental conditions should is function?|In all environmental conditions|Objective|
 |What should be the depth of sowing the seeds?| 4 cm |Constraint|
 |What is time given for construction of the device?| 3 months |Constraint|
+|How much seeds can it hold?|Around 500 grams in weight|Objective|
