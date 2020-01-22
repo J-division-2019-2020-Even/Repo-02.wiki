@@ -21,3 +21,6 @@
 |What should be the depth of sowing the seeds?| 4 cm |Constraint|
 |What is time given for construction of the device?| 3 months |Constraint|
 |How much seeds can it hold?|Around 500 grams in weight|Objective|
+
+**Problem deinition:**Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
+3 months.
