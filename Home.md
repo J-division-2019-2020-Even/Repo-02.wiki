@@ -23,6 +23,7 @@
 |16.How much seeds can it hold?|Around 500 grams in weight|Objective|
 
 **## 1.2 Basic Survey and requirements **
+
 |Observation from Surveys|Requirements|
 |----|----|
 |Weight of Machine|It should be easy to carry and transportable|
