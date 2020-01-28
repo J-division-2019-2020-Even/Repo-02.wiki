@@ -22,7 +22,7 @@
 |15.What is time given for construction of the device?| 3 months |Constraint|
 |16.How much seeds can it hold?|Around 500 grams in weight|Objective|
 
-**## 1.2 Basic Survey and requirements **
+**## 1.2 Basic Survey and requirements**
 
 |Observation from Surveys|Requirements|
 |----|----|
