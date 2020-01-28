@@ -30,9 +30,13 @@
 |Time of operations|The machine should work fine for at least 3 hours|
 |Cost of machine|Machine should be built with given budget|
 |Number of seeds to be sown|Machine should sow around ten seeds per minute|
-|Materials to be used|Materials used to build, must be non toxic and light weight|
+|Materials to be used|Materials used to build, must be non toxic and light weight|****
   
+**## 1.3 Identifying Client's Objectives**
 
+|Sl.no|Objectives|
+|----|----|
+|01|
 
 **Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
 3 months.
