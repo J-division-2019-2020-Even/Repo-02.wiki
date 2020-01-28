@@ -16,12 +16,21 @@
 |9. How many types of seeds must be sown?|More than 10 types|Function|
 |10.Where do you want the seeds to be sown?|In farm (ground)|Function|
 |11.What should be the pattern of sowing?|In straight line|Function|
-|12.What should be the speed of sowing?|Around 10 seeds per minute|Function|
+|12.What should be the speed of sowing?|Around 10 seeds per minute|Objective|
 |13.In what environmental conditions should is function?|In all environmental conditions|Objective|
 |14.What should be the depth of sowing the seeds?| 4 cm |Constraint|
 |15.What is time given for construction of the device?| 3 months |Constraint|
 |16.How much seeds can it hold?|Around 500 grams in weight|Objective|
 
+**## 1.2 Basic Survey and requirements **
+|Observation from Surveys|Requirements|
+|----|----|
+|Weight of Machine|It should be easy to carry and transportable|
+|Time of operations|The machine should work fine for at least 3 hours|
+|Cost of machine|Machine should be built with given budget|
+|Number of seeds to be sown|Machine should sow around ten seeds per minute|
+|Materials to be used|Materials used to build, must be non toxic and light weight|
+  
 
 
 **Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
