@@ -5,7 +5,7 @@
 
 |Question|Answer|Objective/Function/Constraint|
 |----|----|----|
-|1. Should the machine be automatic or manual?|Machine should be automatic|Objective|
+|1. Whether the machine be automatic or manual?|automatic|Objective|
 |2. Machine should be fixed or portable?|Machine should be portable|Objective|
 |3. What should be the maximum weight of the machine?|Less than 3 kg|Constraint|
 |4. What should be the size of machine|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
