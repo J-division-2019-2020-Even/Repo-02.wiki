@@ -9,7 +9,7 @@
 |2. Machine should be fixed or portable?|Machine should be portable|Objective|
 |3. What should be the maximum weight of the machine?|Less than 3 kg|Constraint|
 |4. What should be the size of machine|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
-|5. How much machine can cost?|Try to make it within Rs 5000|Constraint|
+|5. What should be the cost of machine?|Try to make it within Rs 5000|Constraint|
 |6. Should the machine be user friendly?|Machine should be user friendly|Objective|
 |7. How the machine should be controlled|By smartphones|Objective|
 |8. How long should it work?|For 3 hrs|Constraint|
