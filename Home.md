@@ -11,13 +11,13 @@
 |4. What should be the size of machine|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
 |5. What should be the cost of machine?|Try to make it within Rs 5000|Constraint|
 |6. Should the machine be user friendly?|Machine should be user friendly|Objective|
-|7. How the machine should be controlled|By smartphones|Objective|
+|7. How should be the machine controlled?|By smartphones|Objective|
 |8. How long should it work?|For 3 hrs|Constraint|
 |9. How many types of seeds must be sown?|More than 10 types|Function|
 |10.Where do you want the seeds to be sown?|In farm (ground)|Function|
 |11.What should be the pattern of sowing?|In straight line|Function|
 |12.What should be the speed of sowing?|Around 10 seeds per minute|Objective|
-|13.In what environmental conditions should is function?|In all environmental conditions|Objective|
+|13.What should be the environmental conditions for the functioning of machine?|In all environmental conditions|Objective|
 |14.What should be the depth of sowing the seeds?| 4 cm |Constraint|
 |15.What is time given for construction of the device?| 3 months |Constraint|
 |16.How much seeds can it hold?|Around 500 grams in weight|Objective|
