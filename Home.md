@@ -65,4 +65,4 @@
 **Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
 3 months.
 ## Seeds transferred from reservoir to container type seed sowing machine with track chassie
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/IMG_20200131_160432%20(2).jpg)
+
