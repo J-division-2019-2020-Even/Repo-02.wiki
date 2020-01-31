@@ -28,7 +28,7 @@
 |----|----|
 |Weight of Machine|It should be easy to carry and transportable|
 |Time of operations|The machine should work fine for at least 3 hours|
-|Cost of machine|Machine should be built with given budget|
+|Cost of machine|Machine should be built within the given budget|
 |Number of seeds to be sown|Machine should sow around ten seeds per minute|
 |Materials to be used|Materials used to build, must be non toxic and light weight|****
   
