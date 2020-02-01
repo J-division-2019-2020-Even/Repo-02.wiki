@@ -4,13 +4,13 @@
 
 ## **1.2 Basic Survey and requirements**
 
-|Observation from Surveys|Requirements|
-|----|----|
-|Weight of Machine|It should be easy to carry and transportable|
-|Time of operations|The machine should work fine for at least 3 hours|
-|Cost of machine|Machine should be built within the given budget|
-|Number of seeds to be sown|Machine should sow around ten seeds per minute|
-|Materials to be used|Materials used to build, must be non toxic and light weight|****
+|Sl no|Observation from Surveys|Requirements|
+|---|----|----|
+|1|Weight of Machine|It should be easy to carry and transportable|
+|2|Time of operations|The machine should work fine for at least 3 hours|
+|3|Cost of machine|Machine should be built within the given budget|
+|4|Number of seeds to be sown|Machine should sow around ten seeds per minute|
+|5|Materials to be used|Materials used to build, must be non toxic and light weight|****
   
 ## **1.3 Identifying Client's Objectives**
 
