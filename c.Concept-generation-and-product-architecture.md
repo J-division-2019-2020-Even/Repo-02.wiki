@@ -25,8 +25,7 @@
 # MORPHOLOGICAL CHART
 
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(42).png)
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(52).png)
 
 
 ## Concept Selection
