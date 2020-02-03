@@ -44,7 +44,7 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 
  3.  sowing with tractor
 
-
+  ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(33).png)
 
     
 
@@ -56,3 +56,5 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 |Sl.no|Components or Parts used|       |Mechanical/Working principle identified| Links |
 |----|----|----|----|----|
 |     |Electronic|Mechanical|    |    |
+1.|DC motor| | A DC motor is an electrical machine that converts electrical energy into mechanical energy.|https://studyelectrical.com/2014/12/working-principle-of-dc-motor.html
+ 
