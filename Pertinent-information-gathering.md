@@ -117,10 +117,10 @@ Link--- https://en.m.wikipedia.org/wiki/Seed_drill
 
 
                                          
-3. Feildmaster Semi-Automatic Seed Sowing machine: These implements are manufactured with latest technology so that the farmers can easily plant their crops in the field with minimum seed loss and within minimum time.
+3. Feildmaster Automatic Seed Sowing machine: These implements are manufactured with latest technology so that the farmers can easily plant their crops in the field with minimum seed loss and within minimum time.
 
 
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(48).png)
 
 
                                     
