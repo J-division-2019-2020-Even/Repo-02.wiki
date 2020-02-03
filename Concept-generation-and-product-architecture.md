@@ -75,5 +75,6 @@ Concept 4|  |   |   |
  |   |Mobility|Datum|Omni wheels are good on farm condition.|
  |   |Portability|Datum|It is possible as seperate units.|
  |   |User Friendly|Datum|It sows the seed quickly.|
-
+   
+## Selected Design
 
