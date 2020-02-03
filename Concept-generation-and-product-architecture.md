@@ -14,7 +14,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp2image.jpeg)
 
 ## Concept 3
- 
+ ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-02-03%20at%209.05.53%20PM.jpeg)
 
 
 
@@ -64,7 +64,7 @@ Concepts|Objectives|Score given|Justification|
  |   |User Friendly|++|It can drop seed effecintly with the indication of process completion.|
 Concept2|  |   |   |
  |   |Automatic|+|Sows the seed automatically.|
- |   |Mobility|0|Battery powered wheels are long lasting compared to normal wheels.|
+ |   |Mobility|+|Battery powered wheels are long lasting compared to normal wheels.|
  |   |Portability|0|It is portable.|
  |   |User Friendly|+|It can drop the seeds faster.|
 Concept3|  |   |  |
