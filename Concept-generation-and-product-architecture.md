@@ -25,8 +25,8 @@
 
 ## Concept Selection
  ### Weightage to objective
-### Sl.no|Objectives|Weightages|
-### -----|----------|----------|
+ Sl.no|Objectives|Weightages|
+ -----|----------|----------|
 1.|Automatic|10|
 2.|Mobility|8|
 3.|Portability|6|
