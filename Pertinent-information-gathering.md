@@ -69,7 +69,7 @@ for large farms.
 Here is the block diagram of the machine and working of it. This system is nothing but 4 wheel robot system on which seed tank, sowing mechanism and metering device is installed to turn it into automatic operated vehicle.
 This article represents the advanced system for improving the agricultural processes such as cultivation on ploughed land, based on robotic assistance. We developed a vehicle having 4 wheels and operated by DC motor. The machine will cultivate the farm by considering particular column at fixed distance depending upon the crop.
                         
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Picture1.png)
 
 
 LINK----- 
