@@ -56,5 +56,6 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 |Sl.no|Components or Parts used|       |Mechanical/Working principle identified| Links |
 |----|----|----|----|----|
 |     |Electronic|Mechanical|    |    |
-1.|DC motor| | A DC motor is an electrical machine that converts electrical energy into mechanical energy.|https://studyelectrical.com/2014/12/working-principle-of-dc-motor.html
- 
+|1.|DC motor| | A DC motor is an electrical machine that converts electrical energy into mechanical energy.|https://studyelectrical.com/2014/12/working-principle-of-dc-motor.html|
+|2.|    |Seed storage tank|Storage device is  one of the important device of the system. And is designed according to weight  sustained by the robot as  well  as  the  required  capacity  for  planting.|https://studyelectrical.com/2014/12/working-principle-of-dc-motor.html|
+|3.|    |Seed sowing disc|Disc  which is  attached  at the  bottom  of  the  tank allows one seed during one rotation of wheel|https://studyelectrical.com/2014/12/working-principle-of-dc-motor.html|
