@@ -27,8 +27,8 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 ## Existing solutions
  ### 1. Direct seed sowing.
 
-
-    ![](http://www.knowledgebank.irri.org/images/stories/planting-broadcasting.jpg)
+    
+![](http://www.knowledgebank.irri.org/images/stories/planting-broadcasting.jpg)
 
     While this method is cheap, it is very inefficient and very labour intensive and time consuming.
 
