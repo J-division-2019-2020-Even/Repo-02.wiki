@@ -1,6 +1,6 @@
 # Problem Definition
 
-
+**Need statement**: To develop an efficient and cheap machine for seed sowing to increase the efficiency,uniformity in seed sowing pattern and to decrease human labour and costs.
 
 ## **1.2 Basic Survey and requirements**
 
