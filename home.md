@@ -46,5 +46,5 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
     ![](https://media.sciencephoto.com/image/e7700620/800wm)
 
 
-      this method is highly effecient, consumes less time and is effecient, however it is expensive and it is suited only 
+      this method is highly efficient, consumes less time and is effecient, however it is expensive and it is suited only 
       for large farms
