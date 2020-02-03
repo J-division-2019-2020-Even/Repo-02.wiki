@@ -64,4 +64,45 @@ for large farms.
 
 
 
+## DIRECT SOLUTIONS TO NEED STATEMENT
+1.SEED SOWING MACHINE 
+Here is the block diagram of the machine and working of it. This system is nothing but 4 wheel robot system on which seed tank, sowing mechanism and metering device is installed to turn it into automatic operated vehicle.
+This article represents the advanced system for improving the agricultural processes such as cultivation on ploughed land, based on robotic assistance. We developed a vehicle having 4 wheels and operated by DC motor. The machine will cultivate the farm by considering particular column at fixed distance depending upon the crop.
+                        
+
+
+
+LINK----- 
+https://learnmech.com/design-and-fabrication-of-seed-sowing-machine-mechanical-      project/
+
+
+
+2.SEED SOWING MACHINE
+Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
+                     
+       
+LINK-----
+https://nevonprojects.com/automatic-seed-sowing-robot/
+
+
+
+
+
+
+
+
+3.SEED DRILLING MACHINE
+
+A seed drill is a device that sows the seeds for crops by positioning them in the soil and burying them to a specific depth. This ensures that seeds will be distributed evenly.
+The seed drill sows the seeds at the proper seeding rate and depth, ensuring that the seeds are covered by soil. This saves them from being eaten by birds and animals, or being dried up due to exposure to sun. With seed drill machines, seeds are distributed in rows, however the distance between seeds along the row cannot be adjusted by the user as in the case of vacuum precision planters. The distance between rows is typically set by the manufacturer. 
+                  
+   
+
+
+
+Link--- https://en.m.wikipedia.org/wiki/Seed_drill
+
+
+
+
 
