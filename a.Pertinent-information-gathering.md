@@ -3,12 +3,12 @@
 # Introduction 
 ## what is a agri robot ?
 Agri robot is a machine designed to reduce costs and labor associated with agriculture and to also increase efficiency in seed sowing. 
-# Why there is a need for a agri robot ??
+ ## Why there is a need for a agri robot ??
  1. To increase effeciency.
  2. To increase uniformity in seed sowing pattern.
  3. To reduce human labour.
  4. Reduce costs.
-## sources of information 
+### Sources of information 
 1. https://www.youtube.com/watch?v=rI8dLB3Z3bc
    * This is a simple seed sowing machine that makes use of a circular bucket elevator system to pick up the seeds from a 
      reservoir and drop them on the soil.
@@ -25,7 +25,7 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
      both sides and has a hole to drop seeds at appropriate distance and depth, this particular model makes use of horses 
      but can be easily modified to run on motors.  
 # Existing solutions
- 1. Direct seed sowing.
+ ### 1. Direct seed sowing.
 
 
     ![](http://www.knowledgebank.irri.org/images/stories/planting-broadcasting.jpg)
@@ -34,7 +34,7 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 
 ***
 
- 2. Sowing with cattle.
+ ### 2. Sowing with cattle.
 
     ![](https://ak1.picdn.net/shutterstock/videos/28977031/thumb/1.jpg)
 
@@ -42,7 +42,7 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 
 ***
 
- 3.  Sowing with tractor.
+###  3.  Sowing with tractor.
 
   ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(33).png)
 
@@ -65,7 +65,7 @@ for large farms.
 
 
 ## DIRECT SOLUTIONS TO NEED STATEMENT
-1.SEED SOWING MACHINE 
+### 1.SEED SOWING MACHINE 
 Here is the block diagram of the machine and working of it. This system is nothing but 4 wheel robot system on which seed tank, sowing mechanism and metering device is installed to turn it into automatic operated vehicle.
 This article represents the advanced system for improving the agricultural processes such as cultivation on ploughed land, based on robotic assistance. We developed a vehicle having 4 wheels and operated by DC motor. The machine will cultivate the farm by considering particular column at fixed distance depending upon the crop.
                         
@@ -77,7 +77,7 @@ https://learnmech.com/design-and-fabrication-of-seed-sowing-machine-mechanical- 
 
 
 
-2.SEED SOWING MACHINE
+### 2.SEED SOWING MACHINE
 Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(43).png)
@@ -93,7 +93,7 @@ https://nevonprojects.com/automatic-seed-sowing-robot/
 
 
 
-3.SEED DRILLING MACHINE
+### 3.SEED DRILLING MACHINE
 
 A seed drill is a device that sows the seeds for crops by positioning them in the soil and burying them to a specific depth. This ensures that seeds will be distributed evenly.
 The seed drill sows the seeds at the proper seeding rate and depth, ensuring that the seeds are covered by soil. This saves them from being eaten by birds and animals, or being dried up due to exposure to sun. With seed drill machines, seeds are distributed in rows, however the distance between seeds along the row cannot be adjusted by the user as in the case of vacuum precision planters. The distance between rows is typically set by the manufacturer. 
