@@ -10,7 +10,7 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
 
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp2image.jpeg)
 
 
 
