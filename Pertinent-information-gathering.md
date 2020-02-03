@@ -113,11 +113,16 @@ Link--- https://en.m.wikipedia.org/wiki/Seed_drill
 2.Appropriate for the outdoor seeding and can be used in any work condition. Economical as the number of seeds may reduce by more than 50% compared to the man seeding. Clean seeder is light that can be operated by old person and woman which may help to reduce the manpower shortage.
 
 
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(47).png)
 
 
                                          
-3.Feildmaster Semi-Automatic Seed Sowing machine: These implements are manufactured with latest technology so that the farmers can easily plant their crops in the field with minimum seed loss and within minimum time.
+3. Feildmaster Semi-Automatic Seed Sowing machine: These implements are manufactured with latest technology so that the farmers can easily plant their crops in the field with minimum seed loss and within minimum time.
+
+
+
+
+
                                     
 4.Seed sowing robot: This machine which is available to the farmers at the cheaper rate. For various agricultural implements and non-popular in dry land regions of India. The ultimate objective of seed planning using improve sowing equipment it to achieve precise seed distribution within the row.
 
