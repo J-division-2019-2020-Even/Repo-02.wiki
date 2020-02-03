@@ -35,8 +35,8 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
 ***
 
  ### 2. Sowing with cattle.
-
-    ![](https://ak1.picdn.net/shutterstock/videos/28977031/thumb/1.jpg)
+    
+![](https://ak1.picdn.net/shutterstock/videos/28977031/thumb/1.jpg)
 
     This method is slow, moderately efficient and requires moderate manual work, but it very time consuming.
 
