@@ -58,4 +58,6 @@ Concepts|Objectives|Score given|Justification|
  Concept 1| |  |  |
  |   |Automatic|++|It works fine with less user input|
  |   |Mobility|++|Track chessies are best option in the farm|
+ |   |Portability|++|Easy to carry|
+ |   |User Friendly|++|It can drop seed effecintly with the indication of process completion|
 
