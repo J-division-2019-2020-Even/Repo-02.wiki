@@ -56,24 +56,24 @@ Total|8|3|2|0|
 Concepts|Objectives|Score given|Justification|
 --------|----------|-----------|-------------|
  Concept 1| |  |  |
- |   |Automatic|++|It works fine with less user input|
- |   |Mobility|++|Track chessies are best option in the farm|
- |   |Portability|++|Easy to carry|
- |   |User Friendly|++|It can drop seed effecintly with the indication of process completion|
+ |   |Automatic|++|It works fine with less user input.|
+ |   |Mobility|++|Track chessies are best option in the farm.|
+ |   |Portability|++|Easy to carry.|
+ |   |User Friendly|++|It can drop seed effecintly with the indication of process completion.|
 Concept 2|  |   |   |
- |   |Automatic|+|Sows the seed automatically|
- |   |Mobility|0|Battery powered wheels are long lasting compared to normal wheels|
- |   |Portability|0|It is portable|
- |   |User Friendly|+|It can drop the seeds faster|
+ |   |Automatic|+|Sows the seed automatically.|
+ |   |Mobility|0|Battery powered wheels are long lasting compared to normal wheels.|
+ |   |Portability|0|It is portable.|
+ |   |User Friendly|+|It can drop the seeds faster.|
 Concept 3|  |   |  |
- |   |Automatic|+|It works fine with no user input|
- |   |Mobility|+|Track chessie's have a better performance in farm condition|
- |   |Portability|-|It is heavier so it is not easily portable|
- |   |User Friendly|+|It can drop seed effeciently|
+ |   |Automatic|+|It works fine with no user input.|
+ |   |Mobility|+|Track chessie's have a better performance in farm condition.|
+ |   |Portability|-|It is heavier so it is not easily portable.|
+ |   |User Friendly|+|It can drop seed effeciently.|
 Concept 4|  |   |   |
- |   |Automatic|Datum|It is automatic|
- |   |Mobility|Datum|Omni wheels are good on farm condition|
- |   |Portability|Datum|It is possible as seperate units|
- |   |User Friendly|Datum|It sows the seed quickly|
+ |   |Automatic|Datum|It is automatic.|
+ |   |Mobility|Datum|Omni wheels are good on farm condition.|
+ |   |Portability|Datum|It is possible as seperate units.|
+ |   |User Friendly|Datum|It sows the seed quickly.|
 
 
