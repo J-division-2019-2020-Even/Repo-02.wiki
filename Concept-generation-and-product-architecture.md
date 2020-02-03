@@ -23,13 +23,26 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(25).png)
 
-# Concept Selection
- ## Weightage to objective
-Sl.no|Objectives|Weightages|
+## Concept Selection
+ ### Weightage to objective
+### Sl.no|Objectives|Weightages|
 -----|----------|----------|
 1.|Automatic|10|
 2.|Mobility|8|
 3.|Portability|6|
 4.|User friendly|3|
+
+## Pugh Chart
+Objectives|Concept1|Concept2|Concept3|Concept4|
+----------|--------|--------|--------|--------|
+Automatic|++|+|+|Datum|
+Mobility|++|+|+|Datum|
+Portability|++|0|+|Datum|
+User friendly|++|+|+|Datum|
++Score|8|3|3|0|
+-Score|0|0|1|0|
+Total|8|3|2|0|
+
+
 
 
