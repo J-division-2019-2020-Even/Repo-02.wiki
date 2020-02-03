@@ -24,7 +24,7 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
    * This is a multi track sowing device which makes use of a seed filled funnel. The funnel is completely sealed from 
      both sides and has a hole to drop seeds at appropriate distance and depth, this particular model makes use of horses 
      but can be easily modified to run on motors.  
-# Existing solutions
+## # Existing solutions
  ### 1. Direct seed sowing.
 
 
