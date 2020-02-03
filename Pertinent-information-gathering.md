@@ -120,6 +120,9 @@ Link--- https://en.m.wikipedia.org/wiki/Seed_drill
 3.Feildmaster Semi-Automatic Seed Sowing machine: These implements are manufactured with latest technology so that the farmers can easily plant their crops in the field with minimum seed loss and within minimum time.
                                     
 4.Seed sowing robot: This machine which is available to the farmers at the cheaper rate. For various agricultural implements and non-popular in dry land regions of India. The ultimate objective of seed planning using improve sowing equipment it to achieve precise seed distribution within the row.
+
+
+## COST ESTIMATED FOR EXISTING SOLUTION IS AROUND 5000
                                 
 
 
