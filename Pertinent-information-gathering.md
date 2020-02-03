@@ -104,6 +104,18 @@ The seed drill sows the seeds at the proper seeding rate and depth, ensuring tha
 Link--- https://en.m.wikipedia.org/wiki/Seed_drill
 
 
+## Solution from online market
+1.Seeding width can be adjusted to 20cm and appropriate for the reciprocating runs of 2 rows each when seeding 4 rows per ridge. It is the most distributed model across the current farms with verified quality and result. Soil digging, seeding, covering and compacting are all done at once that the labour cost of 15 men can be saved   
+    
+                                                                                      
+2.Appropriate for the outdoor seeding and can be used in any work condition. Economical as the number of seeds may reduce by more than 50% compared to the man seeding. Clean seeder is light that can be operated by old person and woman which may help to reduce the manpower shortage.
+                                         
+3.Feildmaster Semi-Automatic Seed Sowing machine: These implements are manufactured with latest technology so that the farmers can easily plant their crops in the field with minimum seed loss and within minimum time.
+                                    
+4.Seed sowing robot: This machine which is available to the farmers at the cheaper rate. For various agricultural implements and non-popular in dry land regions of India. The ultimate objective of seed planning using improve sowing equipment it to achieve precise seed distribution within the row.
+                                
+
+
 
 
 
