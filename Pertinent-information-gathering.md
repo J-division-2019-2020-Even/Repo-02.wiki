@@ -98,8 +98,7 @@ https://nevonprojects.com/automatic-seed-sowing-robot/
 A seed drill is a device that sows the seeds for crops by positioning them in the soil and burying them to a specific depth. This ensures that seeds will be distributed evenly.
 The seed drill sows the seeds at the proper seeding rate and depth, ensuring that the seeds are covered by soil. This saves them from being eaten by birds and animals, or being dried up due to exposure to sun. With seed drill machines, seeds are distributed in rows, however the distance between seeds along the row cannot be adjusted by the user as in the case of vacuum precision planters. The distance between rows is typically set by the manufacturer. 
                   
-   
-
+   ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(44).png)
 
 
 Link--- https://en.m.wikipedia.org/wiki/Seed_drill
