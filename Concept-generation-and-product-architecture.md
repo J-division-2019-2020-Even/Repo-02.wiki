@@ -57,5 +57,5 @@ Concepts|Objectives|Score given|Justification|
 --------|----------|-----------|-------------|
  Concept 1| |  |  |
  |   |Automatic|++|It works fine with less user input|
-|
+ |   |Mobility|++|Track chessies are best option in the farm|
 
