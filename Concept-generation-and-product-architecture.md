@@ -41,9 +41,6 @@
 
 
 
-
-
-
 ## Pugh Chart
 Objectives|Concept1|Concept2|Concept3|Concept4|
 ----------|--------|--------|--------|--------|
@@ -55,6 +52,10 @@ User friendly|++|+|+|Datum|
 -Score|0|0|1|0|
 Total|8|3|2|0|
 
+## Justification
+Concepts|Objectives|Score given|Justification|
+--------|----------|-----------|-------------|
+ Concept 1| |  |  |
 
 
 
