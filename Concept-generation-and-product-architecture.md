@@ -56,6 +56,6 @@ Total|8|3|2|0|
 Concepts|Objectives|Score given|Justification|
 --------|----------|-----------|-------------|
  Concept 1| |  |  |
-    |Automatic|++|It works fine with less user input|
+ |   |Automatic|++|It works fine with less user input|
 |
 
