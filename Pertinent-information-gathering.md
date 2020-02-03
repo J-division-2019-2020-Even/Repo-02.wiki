@@ -127,6 +127,10 @@ Link--- https://en.m.wikipedia.org/wiki/Seed_drill
 4.Seed sowing robot: This machine which is available to the farmers at the cheaper rate. For various agricultural implements and non-popular in dry land regions of India. The ultimate objective of seed planning using improve sowing equipment it to achieve precise seed distribution within the row.
 
 
+
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(49).png)
+
+
 ## COST ESTIMATED FOR EXISTING SOLUTION IS AROUND 5000
                                 
 
