@@ -27,4 +27,6 @@
  ## Weightage to objective
 Sl.no|Objectives|Weightages|
 -----|----------|----------|
+1.|Automatic|10|
+2.|Mobility|8|
 
