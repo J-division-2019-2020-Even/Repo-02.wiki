@@ -56,6 +56,10 @@ Total|8|3|2|0|
 Concepts|Objectives|Score given|Justification|
 --------|----------|-----------|-------------|
  Concept 1| |  |  |
+  |Automatic|++|It works fine with less usre input|
+  |Mobility|++|Track chassies are best option in farm|
+  |Portability|++|Easy to carry|
+  |User Friendly|++|It can drop seeds effeciently with thw indication of process completion|
 
 
 
