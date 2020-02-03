@@ -6,13 +6,15 @@
 
 
 
-* ## Picking seed from reservoir to container type seed sowing machine with track chassie
+## Concept 1
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
 
+## Concept 2
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp2image.jpeg)
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp3.jpeg)
+## Concept 3
+ ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp3.jpeg)
 
 
 
@@ -78,5 +80,4 @@ Concept 4|  |   |   |
    
 ## Selected Design
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/IMG_20200131_160432%20(2).jpg)
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/raw/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
