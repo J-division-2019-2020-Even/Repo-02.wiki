@@ -12,6 +12,8 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp2image.jpeg)
 
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp3.jpeg)
+
 
 
 
