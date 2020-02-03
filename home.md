@@ -1,0 +1,50 @@
+# Need statement 
+ To develop an efficient and cheap machine for seed sowing to increase the efficiency,uniformity in seed sowing pattern and to decrease human labor and costs  
+# Introduction 
+## what is a agri robot ?
+Agri robot is a machine designed to reduce costs and labor associated with agriculture and to also increase efficiency in seed sowing 
+# Why there is a need for a agri robot ??
+ 1. to increase effeciency
+ 2. to increase uniformity in seed sowing pattern 
+ 3. reduce human labor
+ 4. reduce costs
+## sources of information 
+1. https://www.youtube.com/watch?v=rI8dLB3Z3bc
+   * this is a simple seed sowing machine that makes use of a circular bucket elevator system to pick up the seeds from a 
+     reservoir and drop them on the soil
+     components used are bucket elevator system, DC motor, polymer chassis, arduino uno, , motor driver
+2. https://www.youtube.com/watch?v=S0BFd1jPQEc&t=150s
+   * this is another simple mechanism that makes use only of a seed reservoir with a hole at its bottom to dispense seeds
+      components used are metal/polymer chassis, DC motor, arduino uno board, motor driver    
+3. https://www.youtube.com/watch?v=2qtD3dspznE
+   * while mechanism remains the same as that of the 2nd system, this demonstrator makes use of a Bluetooth module 
+     through which the machine can be controlled via a smartphone
+    components used are metal/polymer chassis, DC motor, arduino uno board, motor driver, Bluetooth module
+4. * this is a multi track sowing device which makes use of a seed filled funnel. The funnel is completely sealed from 
+     both sides and has a hole to drop seeds at appropriate distance and depth, this particular model makes use of horses 
+     but can be easily modified to run on motors   
+# Existing solutions
+ 1. Direct seed sowing 
+
+
+    ![](http://www.knowledgebank.irri.org/images/stories/planting-broadcasting.jpg)
+
+    while this method is cheap, it is very ineffecient and very labour intensive and time consuming
+
+***
+
+ 2. sowing with cattle
+
+    ![](https://ak1.picdn.net/shutterstock/videos/28977031/thumb/1.jpg)
+
+    this method is slow, moderately effecient and requires moderate manual work, but it very time consuming
+
+***
+
+ 3.  sowing with tractor
+
+    ![](https://media.sciencephoto.com/image/e7700620/800wm)
+
+
+      this method is highly effecient, consumes less time and is effecient, however it is expensive and it is suited only 
+      for large farms
