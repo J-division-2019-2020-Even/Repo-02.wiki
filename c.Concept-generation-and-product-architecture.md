@@ -75,7 +75,7 @@ Concept3|  |   |  |
 Concept4|  |   |   |
  |   |Automatic|Datum|It is automatic.|
  |   |Mobility|Datum|Omni wheels are good on farm condition.|
- |   |Portability|Datum|It is possible as seperate units.|
+ |   |Portability|Datum|It is portable as seperate units.|
  |   |User Friendly|Datum|It sows the seed quickly.|
    
 ## Selected Design
