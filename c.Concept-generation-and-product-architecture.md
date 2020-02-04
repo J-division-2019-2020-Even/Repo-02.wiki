@@ -76,8 +76,8 @@ Concept4|  |   |   |
  |   |Automatic|Datum|It is automatic.|
  |   |Mobility|Datum|Omni wheels are good on farm condition.|
  |   |Portability|Datum|It is portable as seperate units.|
- |   |User Friendly|Datum|It sows the seed quickly.|
-   
-_****_## Selected Design
+ |   |User Friendly|Datum|It sows the seed quicky|
+
+**_SELECTED DESIGN_**
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/raw/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
