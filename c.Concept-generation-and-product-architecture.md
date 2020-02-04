@@ -1,5 +1,12 @@
 # FUNCTION TREE
 
+
+
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(54).png)
+
+
+## CLUSTERING THE SUB FUNCTIONS
+
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(53).png)
 
 
