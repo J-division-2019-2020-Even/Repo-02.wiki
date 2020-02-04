@@ -19,8 +19,7 @@
 |01|Machine should be automatic.|
 |02|Machine should be portable.|
 |03|Machine should be user-friendly.|
-|04|Machine should hold 500 grams of seeds.|
-|05|Machine should be strong enough to move on farm.|
+|04|Machine should be strong enough to move on farm.|
 
 ## **1.4 Identify constraints**
 
