@@ -78,6 +78,6 @@ Concept4|  |   |   |
  |   |Portability|Datum|It is portable as seperate units.|
  |   |User Friendly|Datum|It sows the seed quickly.|
    
-## Selected Design
+_****_## Selected Design
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/raw/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
