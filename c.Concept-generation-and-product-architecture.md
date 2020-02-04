@@ -34,7 +34,7 @@
  -----|----------|----------|
 1.|Automatic|10|
 2.|Mobility|8|
-3.|Portability|6|
+3.|cost|6|
 4.|User friendly|3|
 
 
@@ -48,9 +48,9 @@ Objectives|Concept1|Concept2|Concept3|Concept4|
 ----------|--------|--------|--------|--------|
 Automatic|++|+|+|Datum|
 Mobility|++|+|+|Datum|
-Portability|++|0|+|Datum|
+Cost|+|+|++|Datum|
 User friendly|++|+|+|Datum|
-+Score|8|3|3|0|
++Score|48|27|33|0|
 -Score|0|0|1|0|
 Total|8|3|2|0|
 
@@ -60,22 +60,22 @@ Concepts|Objectives|Score given|Justification|
  Concept1| |  |  |
  |   |Automatic|++|It works fine with less user input.|
  |   |Mobility|++|Track chessies are best option in the farm.|
- |   |Portability|++|Easy to carry.|
+ |   |Cost|+|materials used are less expensive.|
  |   |User Friendly|++|It can drop seed effecintly with the indication of process completion.|
 Concept2|  |   |   |
  |   |Automatic|+|Sows the seed automatically.|
  |   |Mobility|+|Battery powered wheels are long lasting compared to normal wheels.|
- |   |Portability|0|It is portable.|
+ |   |Cost|++|materials used are cheaper.|
  |   |User Friendly|+|It can drop the seeds faster.|
 Concept3|  |   |  |
  |   |Automatic|+|It works fine with no user input.|
  |   |Mobility|+|Track chessie's have a better performance in farm condition.|
- |   |Portability|-|It is heavier so it is not easily portable.|
+ |   |Cost|++|Much standard materials are not used hence it is of less cost.|
  |   |User Friendly|+|It can drop seed effeciently.|
 Concept4|  |   |   |
  |   |Automatic|Datum|It is automatic.|
  |   |Mobility|Datum|Omni wheels are good on farm condition.|
- |   |Portability|Datum|It is portable as seperate units.|
+ |   |Cost|Datum|It is cheaper.|
  |   |User Friendly|Datum|It sows the seed quicky|
 
 ## **_SELECTED DESIGN_**
