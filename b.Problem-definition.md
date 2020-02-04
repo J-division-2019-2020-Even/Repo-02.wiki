@@ -36,7 +36,7 @@
 
 |Sl.no|Functions|
 |----|----|
-|01|Machine should be able to sow more than 10 types of seeds.|
+|01|Machine should be able to sow more than 10 types of seeds having diameter over a range of 3 to 5 mm in diameter.|
 |02|Seeds are to be sown in the farm.|
 |03|Device must sow seeds in a straight line.|
 |04|Device should be capable of sowing 10 seeds per minute.|
