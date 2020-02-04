@@ -20,6 +20,7 @@
 |02|Machine should be portable.|
 |03|Machine should be user-friendly.|
 |04|Machine should hold 500 grams of seeds.|
+|05|Machine should be strong enough to move on farm.|
 
 ## **1.4 Identify constraints**
 
@@ -31,15 +32,17 @@
 |04|Machine should work for minimum of 3 hours.|
 |05|Seed should be sown at depth of 4 cm.|
 |06|Device should be constructed in 3 months.|
+|07|Devise must sow seeds in straight line.|
+|07|Devise must be capable of sowing 10 seeds per minute.|
 
 ## **1.5 Establish Functions**
 
 |Sl.no|Functions|
 |----|----|
-|01|Machine should be able to sow more than 10 types of seeds having diameter over a range of 3 to 5 mm in diameter.|
-|02|Seeds are to be sown in the farm.|
-|03|Device must sow seeds in a straight line.|
-|04|Device should be capable of sowing 10 seeds per minute.|
+|01|The machine should change direction when obstacle is present|
+|02|Sowing seed to desired depth|
+|03|Cover the seed after sowing|
+|04|Indicating when seed is emptied|
 
 
 **Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
