@@ -2,12 +2,12 @@
  To develop an efficient and cheap machine for seed sowing to increase the efficiency,uniformity in seed sowing pattern and to decrease human labour and costs.  
 # Introduction 
 ## What is a agri robot ?
-Agri robot is a machine designed to reduce costs and labor associated with agriculture and to also increase efficiency in seed sowing. 
+Agri robot is a machine designed to reduce costs and labour associated with agriculture and to also increase efficiency in seed sowing. 
  ## Why there is a need for a agri robot ??
  1. To increase effeciency.
  2. To increase uniformity in seed sowing pattern.
  3. To reduce human labour.
- 4. Reduce costs.
+ 4. To reduce costs.
 ### Sources of information 
 1. https://www.youtube.com/watch?v=rI8dLB3Z3bc
    * This is a simple seed sowing machine that makes use of a circular bucket elevator system to pick up the seeds from a 
