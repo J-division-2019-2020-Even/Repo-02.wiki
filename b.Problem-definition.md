@@ -45,7 +45,7 @@
 |04|Indicating when seed is emptied|
 
 
-**Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing seeds to desired depth,cover the seeds after sowing, indicating when seed gets emptied keeping in mind that it must be done within 3 months ,must work continuously for at least 3 hours.Also taking into consideration that the weight of machine should not exceed 4 kg.It must be economical i.e must be built within a budget of 5000 rs.
+**Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing seeds to desired depth,cover the seeds after sowing, indicating when seed gets emptied .Considering some constraints like, it must be done within 3 months ,must work continuously for at least 3 hours.Also taking into consideration that the weight of machine should not exceed 4 kg.It must be economical i.e must be built within a budget of 5000 rs.
 
 
 
