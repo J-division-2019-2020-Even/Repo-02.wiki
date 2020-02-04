@@ -26,7 +26,7 @@
 
 |Sl.no|Constraints|
 |----|----|
-|01|Machine should be less weighted.|
+|01|Machine should be less weighted around less than 4 kgs.|
 |02|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|
 |03|Machine should be built within budget of Rs.5000|
 |04|Machine should work for minimum of 3 hours.|
@@ -45,9 +45,7 @@
 |04|Indicating when seed is emptied|
 
 
-**Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing more than 10 types of seeds in farm and should function in all environmental conditions.It must sense the edges and turn left or right accordingly. The device should also be less than 3 kgs and must be constructed within a budget of Rs.5000 in 
-3 months.
-
+**Problem definition:** Design a fully automatic seed sowing machine which must be user friendly and controlled by smartphones.The capacity of holding the seeds should be 500 grams in weight. It must perform some functions like sowing seeds to desired depth,cover the seeds after sowing, indicating when seed gets emptied keeping in mind that it must be done within 3 months ,must work continuously for at least 3 hours.Also taking into consideration that the weight of machine should not exceed 4 kg.It must be economical i.e must be built within a budget of 5000 rs.
 
 
 
