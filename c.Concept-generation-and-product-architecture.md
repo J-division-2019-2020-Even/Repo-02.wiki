@@ -48,11 +48,11 @@ Objectives|Concept1|Concept2|Concept3|Concept4|
 ----------|--------|--------|--------|--------|
 Automatic|++|+|+|Datum|
 Mobility|++|+|+|Datum|
-Cost|+|+|++|Datum|
+Cost|+|-|++|Datum|
 User friendly|++|+|+|Datum|
-+Score|48|27|33|0|
--Score|0|0|1|0|
-Total|8|3|2|0|
++Score|48|19|33|0|
+-Score|0|6|0|0|
+Total|48|13|33|0|
 
 ## Justification
 Concepts|Objectives|Score given|Justification|
@@ -65,7 +65,7 @@ Concepts|Objectives|Score given|Justification|
 Concept2|  |   |   |
  |   |Automatic|+|Sows the seed automatically.|
  |   |Mobility|+|Battery powered wheels are long lasting compared to normal wheels.|
- |   |Cost|++|materials used are cheaper.|
+ |   |Cost|-|Some standard materials are used which are expensive.|
  |   |User Friendly|+|It can drop the seeds faster.|
 Concept3|  |   |  |
  |   |Automatic|+|It works fine with no user input.|
