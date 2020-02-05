@@ -15,10 +15,13 @@
 
 ## Concept 1
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
+
+![](![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg))
+
 
 ## Concept 2
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp2image.jpeg)
+
+![](![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/exp2image.jpeg))
 
 ## Concept 3
  ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-02-03%20at%209.05.53%20PM.jpeg)
@@ -87,5 +90,5 @@ Concept4|  |   |   |
 
 ## **_SELECTED DESIGN_**
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-01-31%20at%204.06.42%20PM.jpeg)
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-02-05%20at%203.39.55%20PM.jpeg)
 
