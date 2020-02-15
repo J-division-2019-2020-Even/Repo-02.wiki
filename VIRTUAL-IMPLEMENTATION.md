@@ -1,0 +1,20 @@
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(62).png)
+
+ # ALGORITHM
+
+1.Start
+2.DC motor turns on to rotate the wheels
+3.IR sensor starts detecting the obstacles
+4.While(1)
+ {
+   if (obstacle present)
+     machine turns right 
+     delays for 3 seconds
+     again turn right 
+  else
+     machine moves straight
+ }
+
+   
+
+    
