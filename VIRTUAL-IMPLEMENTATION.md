@@ -3,8 +3,8 @@
 
  # ALGORITHM
 
-1.Start.
-2.DC motor turns on to rotate the wheels
+1|Start|
+2|DC motor turns on to rotate the wheels|
 3.IR sensor starts detecting the obstacles
 4.While(1)
  {
