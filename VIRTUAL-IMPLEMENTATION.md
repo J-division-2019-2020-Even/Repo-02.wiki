@@ -36,11 +36,6 @@
 
 
 
-# PLOUGHING
-
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(70).png)
-
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(82).png)
 
 
 # COMPLETE CIRCUIT DIAGRAM OF ALL SUBSYSTEMS
@@ -51,8 +46,6 @@
 
 
 # COMPLETE FLOW CHART OF ALL SUBSYSTEMS
-
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/final_flowchart.png)
 
 
 ## **FINAL 3D MODEL**
