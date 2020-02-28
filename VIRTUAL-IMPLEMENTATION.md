@@ -41,10 +41,16 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(82).png)
 
 
-# COMPLETE CIRCUIT DIAGRAM
+# COMPLETE CIRCUIT DIAGRAM OF ALL SUBSYSTEMS
 
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/2020-02-17%20(4).png)
+
+
+
+# COMPLETE FLOW CHART OF ALL SUBSYSTEMS
+
+
 
 
 ## **FINAL 3D MODEL**
