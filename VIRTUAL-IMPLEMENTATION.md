@@ -33,7 +33,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 1.|IR sensor|-|Working voltage 3-5 V dc , size 3.2*1.4 cm|1|-|
 2.|Container|Acrylic sheet|-|3|Cutting and bending|
 3.|LED|-|Working voltage 2.2 V|1|-|
-4.|Buzzer|-|-|1|-|
+4.|Buzzer|-|Voltage ranges from 6-12 V|1|-|
 
 
 
