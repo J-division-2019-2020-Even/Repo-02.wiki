@@ -19,6 +19,13 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(81).png)
 
+## Bill of materials
+Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
+|-|-|-|-|-|-|
+1.|DC motor|-|rpm of 30|2|-|
+2.|IR sensor|-|Working voltage 3-5 V dc , size 3.2*1.4 cm|2|-|
+
+
 
   #  STORING
 
