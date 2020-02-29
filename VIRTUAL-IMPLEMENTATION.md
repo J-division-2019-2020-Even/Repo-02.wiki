@@ -62,7 +62,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 # COMPLETE CIRCUIT DIAGRAM OF ALL SUBSYSTEMS
 
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/2020-02-17%20(4).png)
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/circuit.png)
 
 
 
