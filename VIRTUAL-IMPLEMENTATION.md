@@ -24,6 +24,8 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 |-|-|-|-|-|-|
 1.|DC motor|-|rpm of 30|2|-|
 2.|IR sensor|-|Working voltage 3-5 V dc , size 3.2*1.4 cm|2|-|
+3.|wheels|-|-|4|-|
+
 
 
 
@@ -41,6 +43,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 2.|Container|Acrylic sheet|-|3|Cutting and bending|
 3.|LED|-|Working voltage 2.2 V|1|-|
 4.|Buzzer|-|Voltage ranges from 6-12 V|1|-|
+5.|rods|acrylic sheet|-|3|cutting and bending|
 
 
 
@@ -56,6 +59,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 |-|-|-|-|-|-|
 1.|DC motor|-|12 V,60 rpm|1|-|
 2.|Disc|Foam sheet|diameter=50 mm|1|Cutting|
+3.|base plate|acrylic sheet|-|1|cutting and bending|
 
 
 
