@@ -78,7 +78,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
 
 
-## ** FINAL BILL OF MATERIALS** 
+## **_FINAL BILL OF MATERIALS_**
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
 1.|DC motor|-|rpm of 30|2|-|
