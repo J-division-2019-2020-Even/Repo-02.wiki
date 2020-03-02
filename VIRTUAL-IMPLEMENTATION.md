@@ -60,6 +60,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 1.|DC motor|-|12 V,60 rpm|1|-|
 2.|Disc|Foam sheet|diameter=50 mm|1|Cutting|
 3.|base plate|acrylic sheet|-|1|cutting and bending|
+4.|connecters|acrylic sheet|-|4|cutting and bending|
 
 
 
