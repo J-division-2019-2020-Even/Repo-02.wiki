@@ -49,8 +49,8 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 |-|-|-|-|-|-|
 1.|DC motor|-|12 V,60 rpm|1|-|
 2.|Disc|Foam sheet|diameter=50 mm|1|Cutting|
-3.|base plate|acrylic sheet|-|1|cutting and bending|
-4.|connecters|acrylic sheet|-|4|cutting and bending|
+3.|base plate|acrylic sheet|dimensions are 250*150*20 mm|1|cutting and bending|
+4.|connecters|acrylic sheet|dimensions are 85*12*5 mm|4|cutting and bending|
 
 
 
@@ -75,8 +75,8 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 3.|wheels|-|-|4|-|
 4.|DC motor|-|12 V,60 rpm|1|-|
 5.|Disc|Foam sheet|diameter=50 mm|1|Cutting|
-6.|base plate|acrylic sheet|-|1|cutting and bending|
-7.|connecters|acrylic sheet|-|4|cutting and bending|
+6.|base plate|acrylic sheet|dimensions are 250*150*20 mm|1|cutting and bending|
+7.|connecters|acrylic sheet|dimensions are 85*12*5 mm|4|cutting and bending|
 8.|IR sensor|-|Working voltage 3-5 V dc , size 3.2*1.4 cm|1|-|
 10.|Container|Acrylic sheet|-|3|Cutting and bending|
 11.|LED|-|Working voltage 2.2 V|1|-|
