@@ -11,7 +11,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 |-|-|-|-|-|-|
 1.|DC motor|-|rpm of 30|2|-|
 2.|IR sensor|-|Working voltage 3-5 V dc , size 3.2  1.4 cm|2|-|
-3.|wheels|-|-|4|-|
+3.|wheels|-|diameter of 50 mm |4|-|
 
 
 
