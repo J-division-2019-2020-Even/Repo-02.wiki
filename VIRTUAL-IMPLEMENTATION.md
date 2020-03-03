@@ -3,10 +3,10 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(62).png)
 
 
-Circuit diagram
+### Circuit diagram
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(81).png)
 
-## Bill of materials
+### Bill of materials
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
 1.|DC motor|-|rpm of 30|2|-|
@@ -18,13 +18,13 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
   #  STORING
 
-Flow chart
+### Flow chart
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(68).png)
 
-Circuit diagram
+### Circuit diagram
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(84).png)
 
-## Bill of materials
+### Bill of materials
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
 1.|IR sensor|-|Working voltage 3-5 V dc , size 3.2  1.4 cm|1|-|
@@ -37,14 +37,14 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
 # SOWING
 
-Flow chart
+### Flow chart
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(69).png)
 
-Circuit diagram
+### Circuit diagram
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(82).png)
 
 
-## **_FINAL BILL OF MATERIALS_**
+### Bill of materials
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
 1.|DC motor|-|12 V,60 rpm|1|-|
