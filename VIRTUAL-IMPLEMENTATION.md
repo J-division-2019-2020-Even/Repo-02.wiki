@@ -31,7 +31,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 2.|Container|Acrylic sheet|-|3|Cutting and bending|
 3.|LED|-|Working voltage 2.2 V|1|-|
 4.|Buzzer|-|Voltage ranges from 6-12 V|1|-|
-5.|rods|acrylic sheet|-|3|cutting and bending|
+5.|rods|acrylic sheet|dimensions are 30*10*2 mm|2|cutting and bending|
 
 
 
@@ -81,7 +81,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 10.|Container|Acrylic sheet|-|3|Cutting and bending|
 11.|LED|-|Working voltage 2.2 V|1|-|
 12.|Buzzer|-|Voltage ranges from 6-12 V|1|-|
-13.|rods|acrylic sheet|-|3|cutting and bending|
+13.|rods|acrylic sheet|dimensions are 30*10*2 mm|3|cutting and bending|
 14.|nuts and bolts|-|-|-|
 
 
