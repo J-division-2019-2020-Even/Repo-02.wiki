@@ -88,7 +88,7 @@ sl.no|part name|material|quantity|description|fabrication process|
 6|base plate|acrylic|1|should be strong enough to hold the entire weight of the model. dimensions are 250  150  20 mm |cutting & bending|
 7|wheel axle||2|-|screws|
 8|seed plough|acrylic|1|-|screws|
-9|ir sensor|-|1|Working voltage 3-5 V dc , size 3.2  1.4 cm|double tape|
+9|IR sensor|-|3|Working voltage 3-5 V dc , size 3.2  1.4 cm|double tape|
 10|buzzer|-|1|Voltage ranges from 6-12 V|double tape|
 11|arduino mega 2560|-|1|-|-|
 12|battery |-|1|-|double tape|
