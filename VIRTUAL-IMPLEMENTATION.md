@@ -98,6 +98,7 @@ sl.no|part name|material|quantity|description|fabrication process|
 16|LED|-|1| Working voltage 2.2 V|-|
 
 
-
+# BATTERY AND MOTOR SIZING
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/2020-03-03%20(2).png)
 
 
