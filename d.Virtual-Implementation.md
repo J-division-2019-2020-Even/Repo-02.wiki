@@ -1,9 +1,9 @@
 # MOBILITY
-### Flow chart
+### Flow Chart
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(62).png)
 
 
-### Circuit diagram
+### Circuit Diagram
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(81).png)
 
 ### Bill of materials
@@ -11,7 +11,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 |-|-|-|-|-|-|
 1.|DC motor|-|rpm of 30|2|-|
 2.|IR sensor|-|Working voltage 3-5 V dc , size 3.2  1.4 cm|2|-|
-3.|wheels|-|diameter of 50 mm |4|-|
+3.|Wheels|-|diameter of 50 mm |4|-|
 
 
 
@@ -21,7 +21,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 ### Flow chart
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(68).png)
 
-### Circuit diagram
+### Circuit Diagram
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(84).png)
 
 ### Bill of materials
@@ -31,7 +31,7 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 2.|Container|Acrylic sheet|-|3|Cutting and bending|
 3.|LED|-|Working voltage 2.2 V|1|-|
 4.|Buzzer|-|Voltage ranges from 6-12 V|1|-|
-5.|rods|acrylic sheet|dimensions are 30  10  2 mm|2|cutting and bending|
+5.|Rods|acrylic sheet|dimensions are 30  10  2 mm|2|cutting and bending|
 
 
 
@@ -48,9 +48,9 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
 1.|DC motor|-|12 V,60 rpm|1|-|
-2.|Disc|Foam sheet|diameter=50 mm|1|Cutting|
-3.|base plate|acrylic sheet|dimensions are 250  150  20 mm|1|cutting and bending|
-4.|connecters|acrylic sheet|dimensions are 85  12  5 mm|4|cutting and bending|
+2.|Disc|Foam sheet|Diameter=50 mm|1|Cutting|
+3.|Base plate|Acrylic sheet|dimensions are 250  150  20 mm|1|cutting and bending|
+4.|Connecters|Acrylic sheet|dimensions are 85  12  5 mm|4|cutting and bending|
 
 
 
@@ -78,21 +78,21 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
 sl.no|part name|material|quantity|description|fabrication process|
 -----|----|---------|----------|-------|-------|
-1|connectors|acrylic|2|dimensions are 85  12  5 mm|cutting & bending
-2|wheels|acrylic|4|-|axle
-3|seed container|acrylic|1|should be strong enough to bear the weight of seeds|l-clamp|
-4|seed plough|acrylic|1|-|screws|
-5|covering plate|acrylic|1|-|screws|
-6|base plate|acrylic|1|should be strong enough to hold the entire weight of the model. dimensions are 250  150  20 mm |cutting & bending|
-7|wheel axle||2|-|screws|
-8|seed plough|acrylic|1|-|screws|
+1|Connectors|acrylic|2|dimensions are 85  12  5 mm|cutting & bending
+2|Wheels|acrylic|4|-|axle
+3|Seed container|acrylic|1|should be strong enough to bear the weight of seeds|l-clamp|
+4|Seed plough|acrylic|1|-|screws|
+5|Covering plate|acrylic|1|-|screws|
+6|Base plate|acrylic|1|should be strong enough to hold the entire weight of the model. dimensions are 250  150  20 mm |cutting & bending|
+7|Wheel axle||2|-|screws|
+8|Seed plough|acrylic|1|-|screws|
 9|IR sensor|-|3|Working voltage 3-5 V dc , size 3.2  1.4 cm|double tape|
-10|buzzer|-|1|Voltage ranges from 6-12 V|double tape|
-11|arduino mega 2560|-|1|-|-|
-12|battery |-|1|-|double tape|
+10|Buzzer|-|1|Voltage ranges from 6-12 V|double tape|
+11|Arduino mega 2560|-|1|-|-|
+12|Battery |-|1|-|double tape|
 13|DC motor |-|2|12v, 30RPM |double tape|
-14|servo motor |-|1| |double tape|
-15|seed filtering disc|-|1|diameter=50 mm||
+14|Servo motor |-|1| |double tape|
+15|Seed filtering disc|-|1|diameter=50 mm||
 16|LED|-|1| Working voltage 2.2 V|-|
 
 
