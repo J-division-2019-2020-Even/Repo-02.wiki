@@ -80,18 +80,23 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
 sl.no|part name|material|quantity|description|fabrication process|
 -----|----|---------|----------|-------|-------|
-1|connector|acrylic|4|-|screws
-2|wheels|acrylic|4|-|screws
+1|connectors|acrylic|2|dimensions are 85  12  5 mm|cutting & bending
+2|wheels|acrylic|4|-|axle
 3|seed container|acrylic|1|should be strong enough to bear the weight of seeds|l-clamp|
 4|seed plough|acrylic|1|-|screws|
-5|v-plate|acrylic|1|-|screws|
-6|base plate|acrylic|1|should be strong enough to hold the entire weight of the model |-|
+5|covering plate|acrylic|1|-|screws|
+6|base plate|acrylic|1|should be strong enough to hold the entire weight of the model. dimensions are 250  150  20 mm |cutting & bending|
 7|wheel axle||2|-|screws|
 8|seed plough|acrylic|1|-|screws|
-9|ir sensor|-|1|-|double tape|
-10|buzzer|-|1|-|double tape|
+9|ir sensor|-|1|Working voltage 3-5 V dc , size 3.2  1.4 cm|double tape|
+10|buzzer|-|1|Voltage ranges from 6-12 V|double tape|
 11|arduino mega 2560|-|1|-|-|
 12|battery |-|1|-|double tape|
+13|DC motor |-|2|12v, 30RPM |double tape|
+14|servo motor |-|1| |double tape|
+15|seed filtering disc|-|1|diameter=50 mm||
+16|LED|-|1| Working voltage 2.2 V|-|
+
 
 
 
