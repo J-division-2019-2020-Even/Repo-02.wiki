@@ -72,10 +72,8 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
 ## **FINAL 3D MODEL**
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/abc.jpeg)
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-03-03%20at%208.27.11%20AM.jpeg)
 
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/aaa.jpeg)
-    
 ## **Bill of Materials**
 
 sl.no|part name|material|quantity|description|fabrication process|
