@@ -96,6 +96,7 @@ sl.no|part name|material|quantity|description|fabrication process|
 14|Servo motor |-|1| |double tape|
 15|Seed filtering disc|-|1|diameter=50 mm||
 16|LED|-|1| Working voltage 2.2 V|-|
+17.|Stepper motor|-|1|working voltage 12 V, step angle is 1.8 degree for full step 0.9 degree for half step|-|
 
 
 # BATTERY AND MOTOR SIZING
