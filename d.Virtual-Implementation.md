@@ -76,6 +76,8 @@ ALGORITHM
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-03-04%20at%205.21.58%20PM.jpeg)
 
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-03-04%20at%205.21.57%20PM.jpeg)
+
 ## **Bill of Materials**
 
 sl.no|part name|material|quantity|description|fabrication process|
