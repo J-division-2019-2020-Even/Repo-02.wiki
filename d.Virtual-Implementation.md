@@ -11,21 +11,21 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 |-|-|-|-|-|-|
 1.|DC motor|-|rpm of 30|2|-|
 2.|IR sensor|-|Working voltage 3-5 V dc , size 3.2  1.4 cm|2|-|
-3.|Wheels|-|diameter of 50 mm |4|-|
+3.|Wheels|-|Diameter of 50 mm |4|-|
 
 
 
 
   #  STORING
 
-### Flow chart
+### Flow Chart
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(68).png)
 
 ### Circuit Diagram
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(84).png)
 
 ### Bill of materials
-Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
+Sl.no|Part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
 1.|IR sensor|-|Working voltage 3-5 V dc , size 3.2  1.4 cm|1|-|
 2.|Container|Acrylic sheet|-|3|Cutting and bending|
