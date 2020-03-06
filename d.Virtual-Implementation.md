@@ -101,7 +101,5 @@ sl.no|part name|material|quantity|description|fabrication process|
 17.|Stepper motor|-|1|working voltage 12 V, step angle is 1.8 degree for full step 0.9 degree for half step|-|
 
 
-# BATTERY AND MOTOR SIZING
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/2020-03-03%20(2).png)
 
 
