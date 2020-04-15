@@ -41,8 +41,7 @@ Sl.no|Part name|Materials with which the part is made up of|Specifications of th
 ![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(69).png)
 
 ### Circuit diagram
-![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(82).png)
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/Screenshot%20(143).png)
 
 ### Bill of materials
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
