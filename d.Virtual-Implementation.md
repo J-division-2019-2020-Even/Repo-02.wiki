@@ -104,7 +104,7 @@ sl.no|part name|material|quantity|description|fabrication process|
 
 
 
-
+![](https://github.com/J-division-2019-2020-Even/Repo-02/blob/master/WhatsApp%20Image%202020-04-15%20at%2010.35.09%20PM%20(1).jpeg)
 
 
 ## BATTERY SIZING
