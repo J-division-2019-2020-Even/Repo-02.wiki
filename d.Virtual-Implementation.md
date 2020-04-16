@@ -66,7 +66,33 @@ Sl.no|part name|Materials with which the part is made up of|Specifications of th
 
 
 ALGORITHM
-1. Start  2. Servo motor on for rotating sowing disc 3. DC motor on for mobility IR sensor detection for obstacle and seed level 4.  if (obstacle present ) { Bot will turn right and delays for 3 seconds again turns right and delays for 3 seconds then starts moving straight.}   else {  Bot moves straight  }  5. if (seed level is below 1 cm )  {    LED starts blinking as a result buzzer  will  be on.  6. Stop
+1. Start 
+
+2. Servo motor on for rotating sowing disc 
+
+3. DC motor on for mobility IR sensor detection for obstacle and seed level 
+
+4.  if (obstacle present ) 
+{ 
+
+Bot will turn right and delays for 3 seconds again turns right and delays for 3 seconds then starts moving straight.
+
+} 
+else 
+
+{
+
+  Bot moves straight 
+
+}  
+
+5. if (seed level is below 1 cm )  
+
+{    
+
+LED starts blinking as a result buzzer  will  be on.  
+
+6. Stop
 
 
 
