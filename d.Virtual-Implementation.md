@@ -73,24 +73,30 @@ ALGORITHM
 3. DC motor on for mobility IR sensor detection for obstacle and seed level 
 
 4.  if (obstacle present ) 
-{ 
+ { 
+   rotating disc stops rotating.
 
-Bot will turn right and delays for 3 seconds again turns right and delays for 3 seconds then starts moving straight.
+   Bot will turn right and delays for 3 seconds again turns right and delays for 3 seconds then starts moving straight.
 
-} 
-else 
+ } 
+    else 
 
-{
+ {
 
-  Bot moves straight 
+    Bot moves straight 
 
-}  
+ }  
 
 5. if (seed level is below 1 cm )  
 
-{    
+   {    
+       dc motor stops rotating
 
-LED starts blinking as a result buzzer  will  be on.  
+       rotating disc stops rotating
+
+       LED starts blinking as a result buzzer  will  be on.  
+
+   }
 
 6. Stop
 
