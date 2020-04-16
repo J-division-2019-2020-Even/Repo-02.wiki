@@ -32,7 +32,7 @@ void loop()
    {
 
       digitalWrite(1,1);
-
+     
       digitalWrite(2,0);
 
       digitalWrite(3,0);
