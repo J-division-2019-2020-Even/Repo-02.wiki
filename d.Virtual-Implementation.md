@@ -90,7 +90,7 @@ ALGORITHM
 5. if (seed level is below 1 cm )  
 
    {    
-       dc motor stops rotating
+        dc motor stops rotating
 
        rotating disc stops rotating
 
