@@ -46,7 +46,7 @@ Sl.no|Part name|Materials with which the part is made up of|Specifications of th
 ### Bill of materials
 Sl.no|part name|Materials with which the part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |-|-|-|-|-|-|
-1.|DC motor|-|12 V,60 rpm|1|-|
+1.|servo motor|-|-|1|-|
 2.|Disc|Foam sheet|Diameter=50 mm|1|Cutting|
 3.|Base plate|Acrylic sheet|dimensions are 250  150  20 mm|1|cutting and bending|
 4.|Connecters|Acrylic sheet|dimensions are 85  12  5 mm|4|cutting and bending|
