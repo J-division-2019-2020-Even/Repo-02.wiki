@@ -2,6 +2,23 @@
 
 **Need statement**: To develop an efficient and cheap machine for seed sowing to increase the efficiency,uniformity in seed sowing pattern and to decrease human labour and costs.
 
+## **1.1 QUESTION AND ANSWER**
+|Sl no|Question|Answer|Objective/Function/Constraint|
+|-|-|-|-|
+1.|Should the machine be automatic or manual?|It should be automatic|Objective|
+2.|Should  the machine be user-friendly?|Yes|Objective|
+3.|How much should the machine cost?|5000|constraint|
+4.|Should the machine be fixed or portable?|portable|Objective|
+5.|what should be the dimensions of the machine?|( 1.5 ft X 1.5 ft X 1.5 ft)|constraint|
+6.should there be indication when seed is emptied|yes|function|
+7.|What must be the maximum weight of machine|4 kg|constraint|
+8.|what must be the seed sowing rate?|10 seeds per minute|constraint|
+9.|At what depth seed must be sown?|4 cm|constraint|
+10|What must be the path of machine while sowing?|straight line|constraint|
+
+
+
+
 ## **1.2 Basic Survey and requirements**
 
 |Sl no|Observation from Surveys|Requirements|
@@ -32,7 +49,7 @@
 |05|Seed should be sown at depth of 4 cm.|
 |06|Device should be constructed in 3 months.|
 |07|Devise must sow seeds in straight line.|
-|07|Devise must be capable of sowing 10 seeds per minute.|
+|08|Devise must be capable of sowing 10 seeds per minute.|
 
 ## **1.5 Establish Functions**
 
