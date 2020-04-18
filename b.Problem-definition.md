@@ -10,7 +10,7 @@
 3.|How much should the machine cost?|5000|constraint|
 4.|Should the machine be fixed or portable?|portable|Objective|
 5.|what should be the dimensions of the machine?|( 1.5 ft X 1.5 ft X 1.5 ft)|constraint|
-6.should there be indication when seed is emptied|yes|function|
+6.|should there be indication when seed is emptied|yes|function|
 7.|What must be the maximum weight of machine|4 kg|constraint|
 8.|what must be the seed sowing rate?|10 seeds per minute|constraint|
 9.|At what depth seed must be sown?|4 cm|constraint|
